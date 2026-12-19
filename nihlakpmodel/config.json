@@ -1,0 +1,12 @@
+{
+    "model_name": "NIHLAKP",
+    "model_type": "Decoder-Only Transformer",
+    "vocab_size": 60,
+    "embedding_dim": 128,
+    "num_layers": 4,
+    "num_heads": 4,
+    "context_length": 128,
+    "dropout": 0.1,
+    "training_method": "Random Initialization",
+    "pretrained_weights": false
+}
